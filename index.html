@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OG Blend — Ceylon's Organic Treasures</title>
+    <meta name="description" content="Premium organic Ceylon cinnamon sourced directly from Sri Lankan farms. USDA Organic, Kosher, Non-GMO. Shop now on Amazon.">
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -20,13 +21,17 @@
                 </div>
             </a>
             <nav>
-                <ul class="nav-menu">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#products">Products</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                    <li><a href="#products" onclick="closeMenu()">Products</a></li>
+                    <li><a href="#benefits" onclick="closeMenu()">Benefits</a></li>
+                    <li><a href="#about" onclick="closeMenu()">Our Story</a></li>
+                    <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
                 </ul>
             </nav>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
@@ -35,13 +40,22 @@
         <!-- HERO -->
         <section id="home" class="hero">
             <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <span class="hero-eyebrow">Sourced from Sri Lanka</span>
+            <div class="hero-content reveal">
+                <span class="hero-eyebrow">🌿 Sourced from Sri Lanka</span>
                 <h1>Pure Ceylon.<br>Organically Grown.</h1>
-                <p>The world's finest true cinnamon — harvested by hand, certified organic, delivered to your door.</p>
+                <p>The world's finest true cinnamon — harvested by hand, certified organic, and delivered fresh to your door.</p>
                 <div class="hero-actions">
-                    <button class="btn-primary" onclick="scrollToProducts()">Shop Now</button>
-                    <a href="#about" class="btn-ghost">Our Story</a>
+                    <button class="btn-primary btn-lg" onclick="scrollToProducts()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                        Shop Now
+                    </button>
+                    <a href="#about" class="btn-ghost btn-lg">Our Story</a>
+                </div>
+                <div class="hero-badges">
+                    <span>✓ USDA Organic</span>
+                    <span>✓ Kosher</span>
+                    <span>✓ Non-GMO</span>
+                    <span>✓ Filler Free</span>
                 </div>
             </div>
             <div class="hero-scroll-hint">
@@ -83,15 +97,14 @@
         <!-- PRODUCTS -->
         <section id="products" class="products">
             <div class="container">
-                <div class="section-header">
+                <div class="section-header reveal">
                     <span class="section-eyebrow">Our Collection</span>
                     <h2>Premium Organic Spices</h2>
                     <p>Every product is hand-selected, lab-tested, and packed to preserve maximum freshness and potency.</p>
                 </div>
                 <div class="product-grid">
 
-                    <!-- Product 1 -->
-                    <div class="product-card">
+                    <div class="product-card reveal">
                         <div class="product-badge">Best Seller</div>
                         <div class="product-images">
                             <img src="Orgnic_Ceylon_Cinnamon_Powder.png" alt="Organic Ceylon Cinnamon Powder 1lb" class="product-img active">
@@ -119,8 +132,7 @@
                         </div>
                     </div>
 
-                    <!-- Product 2 -->
-                    <div class="product-card">
+                    <div class="product-card reveal">
                         <div class="product-images">
                             <img src="Organic_Ceylon_Cinnamon_Sticks.png" alt="Organic Ceylon Cinnamon Sticks" class="product-img active">
                             <img src="OG-Blend-Cinnamon-Sticks White.jpg" alt="Organic Ceylon Cinnamon Sticks package" class="product-img">
@@ -147,8 +159,7 @@
                         </div>
                     </div>
 
-                    <!-- Product 3 -->
-                    <div class="product-card">
+                    <div class="product-card reveal">
                         <div class="product-badge product-badge--new">New</div>
                         <div class="product-images">
                             <img src="01-front.JPG" alt="OG Blend Organic Ceylon Cinnamon Powder 2oz" class="product-img active no-zoom">
@@ -178,29 +189,124 @@
             </div>
         </section>
 
+        <!-- HEALTH BENEFITS -->
+        <section id="benefits" class="benefits-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">Why Ceylon Cinnamon</span>
+                    <h2>A Spice That Works as Hard as You Do</h2>
+                    <p>Unlike common cassia cinnamon, Ceylon cinnamon is the true variety — lighter, sweeter, and with significantly lower coumarin levels, making it safe for daily use.</p>
+                </div>
+                <div class="benefits-grid">
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon">🩸</div>
+                        <h4>Supports Blood Sugar Balance</h4>
+                        <p>Studies suggest Ceylon cinnamon may help maintain healthy blood sugar levels when taken as part of a balanced diet.*</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon">❤️</div>
+                        <h4>Heart Health Support</h4>
+                        <p>Rich in antioxidants and anti-inflammatory compounds that support cardiovascular wellness.*</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon">🛡️</div>
+                        <h4>Natural Anti-Inflammatory</h4>
+                        <p>Loaded with cinnamaldehyde and polyphenols that help the body combat oxidative stress naturally.*</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon">🧠</div>
+                        <h4>Brain &amp; Gut Wellness</h4>
+                        <p>Emerging research points to cinnamon's role in supporting cognitive function and healthy gut microbiome balance.*</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon">🍃</div>
+                        <h4>Low Coumarin — Safe Daily</h4>
+                        <p>Ceylon cinnamon contains up to 1,200× less coumarin than cassia, making it the choice for everyday use.*</p>
+                    </div>
+                    <div class="benefit-card reveal">
+                        <div class="benefit-icon">✨</div>
+                        <h4>Pure, No Fillers</h4>
+                        <p>What's in the bag is exactly what it says — 100% organic Ceylon cinnamon. Nothing added, nothing hidden.</p>
+                    </div>
+                </div>
+                <p class="disclaimer">* These statements have not been evaluated by the FDA. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+            </div>
+        </section>
+
+        <!-- HOW TO USE -->
+        <section class="usage-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">Endless Ways to Enjoy</span>
+                    <h2>One Spice. Every Moment.</h2>
+                </div>
+                <div class="usage-grid">
+                    <div class="usage-card reveal">
+                        <div class="usage-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Morning coffee with cinnamon">
+                        </div>
+                        <div class="usage-text">
+                            <span class="usage-tag">Morning Ritual</span>
+                            <h4>Stir into your coffee, oatmeal, or smoothie</h4>
+                            <p>Start the day with a pinch of warmth. A single teaspoon transforms your morning routine into something grounding and nourishing.</p>
+                        </div>
+                    </div>
+                    <div class="usage-card reveal">
+                        <div class="usage-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Cooking with cinnamon">
+                        </div>
+                        <div class="usage-text">
+                            <span class="usage-tag">In the Kitchen</span>
+                            <h4>Elevate every dish — sweet or savory</h4>
+                            <p>From slow-cooked curries to holiday baking, Ceylon cinnamon's delicate, non-bitter flavor works in recipes where cassia falls flat.</p>
+                        </div>
+                    </div>
+                    <div class="usage-card reveal">
+                        <div class="usage-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Healthy lifestyle">
+                        </div>
+                        <div class="usage-text">
+                            <span class="usage-tag">Wellness &amp; Health</span>
+                            <h4>Add to teas, tonics &amp; supplements</h4>
+                            <p>Used for centuries in Ayurvedic and traditional medicine, Ceylon cinnamon integrates seamlessly into any wellness practice.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOCIAL PROOF -->
+        <div class="reviews-banner">
+            <div class="container">
+                <div class="reviews-inner reveal">
+                    <div class="reviews-stars">★★★★★</div>
+                    <blockquote>"I switched from regular cinnamon to OG Blend and the difference is remarkable — the flavor is lighter, sweeter, and I love knowing exactly where it comes from. This is now a pantry staple in our home."</blockquote>
+                    <cite>— Verified Amazon Customer</cite>
+                </div>
+            </div>
+        </div>
+
         <!-- OUR STORY -->
         <section id="about" class="story-section">
             <div class="container">
-
-                <div class="story-hero">
+                <div class="story-hero reveal">
                     <span class="section-eyebrow">Our Story</span>
                     <h2>From Sri Lanka<br>to Your Table</h2>
                     <p class="story-lead">Some things are worth crossing an ocean for.</p>
                 </div>
-
                 <div class="story-grid">
-                    <div class="story-text">
+                    <div class="story-text reveal">
                         <p>Rooted in Sri Lanka and proudly <strong>woman- and minority-owned</strong>, OG Blend was built on a simple belief: the farmers who grow extraordinary harvests deserve to share in their value — and you deserve to taste the real thing, not a mass-produced imitation.</p>
                         <p>We partner directly with local farming communities across the island, starting with authentic Ceylon cinnamon. Every harvest reflects the soil, climate, and care of the people behind it. We bring these goods to the United States with intention — honoring where they come from while making them part of everyday life here.</p>
                         <p>Cinnamon leads our lineup today, but OG Blend is built for the long view. We're laying the groundwork to bring Ceylon tea, coconut products, and single-origin spices to American kitchens through the same direct, respectful relationships.</p>
                         <p class="story-cta-text">When you choose OG Blend, you're supporting independent Sri Lankan growers, backing diverse leadership, and bringing honest, traceable craftsmanship into your home.</p>
                         <a href="#products" class="btn-primary story-btn">Shop Our Products</a>
                     </div>
-                    <div class="story-pillars">
+                    <div class="story-pillars reveal">
                         <div class="pillar-card">
                             <div class="pillar-icon">🌿</div>
                             <strong>Direct from the Farm</strong>
-                            <span>We partner with certified organic growers across Sri Lanka's cinnamon heartland — no middlemen, no compromise.</span>
+                            <span>No middlemen. We work directly with certified organic growers across Sri Lanka's cinnamon heartland.</span>
                         </div>
                         <div class="pillar-card">
                             <div class="pillar-icon">👩🏽‍💼</div>
@@ -210,7 +316,7 @@
                         <div class="pillar-card">
                             <div class="pillar-icon">🔬</div>
                             <strong>Lab Tested &amp; Verified</strong>
-                            <span>Every batch is third-party tested for purity, potency, and the absence of heavy metals or contaminants.</span>
+                            <span>Every batch is third-party tested for purity, potency, and freedom from heavy metals or contaminants.</span>
                         </div>
                         <div class="pillar-card">
                             <div class="pillar-icon">🌏</div>
@@ -219,8 +325,7 @@
                         </div>
                     </div>
                 </div>
-
-                <div class="cert-strip">
+                <div class="cert-strip reveal">
                     <div class="cert-card"><div class="cert-icon">🌾</div><span>USDA Organic</span></div>
                     <div class="cert-card"><div class="cert-icon">✡️</div><span>Kosher</span></div>
                     <div class="cert-card"><div class="cert-icon">🚫</div><span>GMO Free</span></div>
@@ -228,22 +333,19 @@
                     <div class="cert-card"><div class="cert-icon">💯</div><span>Filler Free</span></div>
                     <div class="cert-card"><div class="cert-icon">🇱🇰</div><span>Sri Lankan Origin</span></div>
                 </div>
-
-            </div>
-                </div>
             </div>
         </section>
 
         <!-- CONTACT -->
         <section id="contact" class="contact">
             <div class="container">
-                <div class="section-header">
+                <div class="section-header reveal">
                     <span class="section-eyebrow">Get in Touch</span>
                     <h2>Contact Us</h2>
                     <p>Questions, wholesale inquiries, or just want to say hello — we'd love to hear from you.</p>
                 </div>
                 <div class="contact-grid">
-                    <form class="contact-form" onsubmit="submitForm(event)">
+                    <form class="contact-form reveal" onsubmit="submitForm(event)">
                         <div class="form-row">
                             <div class="form-group">
                                 <label>Name</label>
@@ -261,7 +363,7 @@
                         <p class="signup-text">✓ Sign up for exclusive offers and updates</p>
                         <button type="submit" class="btn-primary btn-full">Send Message</button>
                     </form>
-                    <div class="contact-details">
+                    <div class="contact-details reveal">
                         <div class="contact-card">
                             <div class="contact-icon">✉️</div>
                             <div>
@@ -301,7 +403,8 @@
                 <strong>Quick Links</strong>
                 <a href="#home">Home</a>
                 <a href="#products">Products</a>
-                <a href="#about">About</a>
+                <a href="#benefits">Benefits</a>
+                <a href="#about">Our Story</a>
                 <a href="#contact">Contact</a>
             </div>
             <div class="footer-links">
@@ -314,7 +417,7 @@
                 <strong>Contact</strong>
                 <a href="mailto:info@ogblend.store">info@ogblend.store</a>
                 <span>+1 (833) OG-BLEND</span>
-                <span>New York, NY</span>
+                <span>Lynbrook, NY</span>
             </div>
         </div>
         <div class="footer-bottom">
