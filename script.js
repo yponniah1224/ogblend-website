@@ -1,6 +1,6 @@
 
-// Reset all product cards to first image on load
-document.addEventListener('DOMContentLoaded', () => {
+// Reset all product cards to first image on load — runs after full page render
+function initCarousels() {
     document.querySelectorAll('.product-card').forEach(card => {
         const images = card.querySelectorAll('.product-img');
         const dots = card.querySelectorAll('.dot');
@@ -9,7 +9,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (images[0]) images[0].classList.add('active');
         if (dots[0]) dots[0].classList.add('active');
     });
-});
+}
+document.addEventListener('DOMContentLoaded', initCarousels);
+window.addEventListener('load', initCarousels);
+window.addEventListener('pageshow', initCarousels);
 // Scroll to products
 function scrollToProducts() {
     document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
