@@ -176,6 +176,10 @@ body {
     opacity: 1;
 }
 
+.product-img.no-zoom {
+    transform: scale(1);
+}
+
 .image-dots {
     text-align: center;
     margin-bottom: 1rem;
