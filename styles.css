@@ -47,6 +47,10 @@ body {
     opacity: 1;
     transform: translateY(0);
 }
+/* Prevent reveal animation from hiding images inside product cards */
+.product-card .product-img.active {
+    opacity: 1 !important;
+}
 
 /* =============================================
    NAVBAR
