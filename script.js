@@ -1,3 +1,15 @@
+
+// Reset all product cards to first image on load
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.product-card').forEach(card => {
+        const images = card.querySelectorAll('.product-img');
+        const dots = card.querySelectorAll('.dot');
+        images.forEach(img => img.classList.remove('active'));
+        dots.forEach(d => d.classList.remove('active'));
+        if (images[0]) images[0].classList.add('active');
+        if (dots[0]) dots[0].classList.add('active');
+    });
+});
 // Scroll to products
 function scrollToProducts() {
     document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
