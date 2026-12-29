@@ -3,51 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OG Blend - Ceylon's Organic Treasures</title>
+    <title>OG Blend — Ceylon's Organic Treasures</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-            <div class="nav-container">
-                <div class="logo">
-                    <img src="IMG_6486.JPG" alt="OG Blend Logo" class="logo-img">
-                    <div class="logo-text">
-                        <h1>OG Blend</h1>
-                        <span>Ceylon's Organic Treasures</span>
-                    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <img src="IMG_6486.JPG" alt="OG Blend Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-brand">OG Blend</span>
+                    <span class="logo-sub">Ceylon's Organic Treasures</span>
                 </div>
+            </a>
+            <nav>
                 <ul class="nav-menu">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#products">Products</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
-            </div>
-        </nav>
+            </nav>
+        </div>
     </header>
 
     <main>
+
+        <!-- HERO -->
         <section id="home" class="hero">
+            <div class="hero-overlay"></div>
             <div class="hero-content">
-                <h1>Ceylon's Organic Treasures</h1>
-                <p>Experience the authentic taste of Sri Lankan spices, sourced directly from organic farms</p>
-                <button class="cta-button" onclick="scrollToProducts()">Shop Now</button>
+                <span class="hero-eyebrow">Sourced from Sri Lanka</span>
+                <h1>Pure Ceylon.<br>Organically Grown.</h1>
+                <p>The world's finest true cinnamon — harvested by hand, certified organic, delivered to your door.</p>
+                <div class="hero-actions">
+                    <button class="btn-primary" onclick="scrollToProducts()">Shop Now</button>
+                    <a href="#about" class="btn-ghost">Our Story</a>
+                </div>
+            </div>
+            <div class="hero-scroll-hint">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
             </div>
         </section>
 
+        <!-- TRUST BAR -->
+        <div class="trust-bar">
+            <div class="trust-container">
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <span>USDA Certified Organic</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg>
+                    <span>Directly Farm Sourced</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    <span>Non-GMO &amp; Vegan</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+                    <span>Kosher Certified</span>
+                </div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                    <span>No Fillers or Additives</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCTS -->
         <section id="products" class="products">
             <div class="container">
-                <h2>Our Products</h2>
+                <div class="section-header">
+                    <span class="section-eyebrow">Our Collection</span>
+                    <h2>Premium Organic Spices</h2>
+                    <p>Every product is hand-selected, lab-tested, and packed to preserve maximum freshness and potency.</p>
+                </div>
                 <div class="product-grid">
+
+                    <!-- Product 1 -->
                     <div class="product-card">
+                        <div class="product-badge">Best Seller</div>
                         <div class="product-images">
-                            <img src="Orgnic_Ceylon_Cinnamon_Powder.png" alt="Organic Ceylon Cinnamon Powder - 1" class="product-img active">
-                            <img src="OG-Blend-Cinnamon-Powder- White.jpg" alt="Organic Ceylon Cinnamon Powder - 2" class="product-img">
+                            <img src="Orgnic_Ceylon_Cinnamon_Powder.png" alt="Organic Ceylon Cinnamon Powder 1lb" class="product-img active">
+                            <img src="OG-Blend-Cinnamon-Powder- White.jpg" alt="Organic Ceylon Cinnamon Powder package" class="product-img">
                             <img src="Pure_Ethical_Authentic.png" alt="Pure Ethical Authentic" class="product-img">
                             <img src="Suggested_Use.png" alt="Suggested Use" class="product-img">
-                            <img src="OG-Blend-Cinnamon-Both-Post-1.jpg" alt="Both products image" class="product-img">
+                            <img src="OG-Blend-Cinnamon-Both-Post-1.jpg" alt="OG Blend product range" class="product-img">
                         </div>
                         <div class="image-dots">
                             <span class="dot active" onclick="showImage(this, 0)"></span>
@@ -56,42 +107,54 @@
                             <span class="dot" onclick="showImage(this, 3)"></span>
                             <span class="dot" onclick="showImage(this, 4)"></span>
                         </div>
-                        <h3>Organic Ceylon Cinnamon Powder</h3>
-                        <p>Premium quality finely ground cinnamon - Net Wt. 454g | 1 lb</p>
-                        <div class="price">
-                            <a href="https://www.amazon.com/dp/B0FWMWVMGT" target="_blank" rel="noopener noreferrer">Available on Amazon</a>
+                        <div class="product-info">
+                            <span class="product-category">Cinnamon Powder</span>
+                            <h3>Organic Ceylon Cinnamon Powder</h3>
+                            <p class="product-weight">Net Wt. 454g &nbsp;|&nbsp; 1 lb</p>
+                            <div class="product-stars">★★★★★ <span>5.0</span></div>
+                            <a class="btn-buy" href="https://www.amazon.com/dp/B0FWMWVMGT" target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                                Buy on Amazon
+                            </a>
                         </div>
-                        <a class="buy-button" href="https://www.amazon.com/dp/B0FWMWVMGT" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
-                    </div>
-                    <div class="product-card">
-                        <div class="product-images">
-                            <img src="Organic_Ceylon_Cinnamon_Sticks.png" alt="Organic Ceylon Cinnamon Sticks - 1" class="product-img active">
-                            <img src="OG-Blend-Cinnamon-Sticks White.jpg" alt="Organic Ceylon Cinnamon Sticks - 2" class="product-img">
-                            <img src="Pure_Ethical_Authentic.png" alt="Pure Ethical Authentic" class="product-img">
-                            <img src="Suggested_Use.png" alt="Suggested Use" class="product-img">
-                            <img src="OG-Blend-Cinnamon-Both-Post-1.jpg" alt="Both products image" class="product-img">
-                        </div>
-                        <div class="image-dots">
-                            <span class="dot active" onclick="showImage(this, 0)"></span>
-                            <span class="dot" onclick="showImage(this, 1)"></span>
-                            <span class="dot" onclick="showImage(this, 2)"></span>
-                            <span class="dot" onclick="showImage(this, 3)"></span>
-                            <span class="dot" onclick="showImage(this, 4)"></span>
-                        </div>
-                        <h3>Organic Ceylon Cinnamon Sticks</h3>
-                        <p>Premium quality whole cinnamon sticks - 1 oz</p>
-                        <div class="price">
-                            <a href="https://www.amazon.com/dp/B0FWNHMYPP" target="_blank" rel="noopener noreferrer">Available on Amazon</a>
-                        </div>
-                        <a class="buy-button" href="https://www.amazon.com/dp/B0FWNHMYPP" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
                     </div>
 
+                    <!-- Product 2 -->
                     <div class="product-card">
                         <div class="product-images">
-                            <img src="01-front.JPG" alt="OG Blend Organic Ceylon Cinnamon Powder 2oz - Front" class="product-img active no-zoom">
-                            <img src="02-nutrition.JPG" alt="OG Blend Organic Ceylon Cinnamon Powder 2oz - Nutrition Facts" class="product-img no-zoom">
-                            <img src="03-ingredients.jpg" alt="OG Blend Organic Ceylon Cinnamon Powder 2oz - Ingredients" class="product-img no-zoom">
-                            <img src="04-barcode.jpg" alt="OG Blend Organic Ceylon Cinnamon Powder 2oz - Barcode" class="product-img no-zoom">
+                            <img src="Organic_Ceylon_Cinnamon_Sticks.png" alt="Organic Ceylon Cinnamon Sticks" class="product-img active">
+                            <img src="OG-Blend-Cinnamon-Sticks White.jpg" alt="Organic Ceylon Cinnamon Sticks package" class="product-img">
+                            <img src="Pure_Ethical_Authentic.png" alt="Pure Ethical Authentic" class="product-img">
+                            <img src="Suggested_Use.png" alt="Suggested Use" class="product-img">
+                            <img src="OG-Blend-Cinnamon-Both-Post-1.jpg" alt="OG Blend product range" class="product-img">
+                        </div>
+                        <div class="image-dots">
+                            <span class="dot active" onclick="showImage(this, 0)"></span>
+                            <span class="dot" onclick="showImage(this, 1)"></span>
+                            <span class="dot" onclick="showImage(this, 2)"></span>
+                            <span class="dot" onclick="showImage(this, 3)"></span>
+                            <span class="dot" onclick="showImage(this, 4)"></span>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Cinnamon Sticks</span>
+                            <h3>Organic Ceylon Cinnamon Sticks</h3>
+                            <p class="product-weight">Net Wt. 28g &nbsp;|&nbsp; 1 oz</p>
+                            <div class="product-stars">★★★★★ <span>5.0</span></div>
+                            <a class="btn-buy" href="https://www.amazon.com/dp/B0FWNHMYPP" target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                                Buy on Amazon
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-badge product-badge--new">New</div>
+                        <div class="product-images">
+                            <img src="01-front.JPG" alt="OG Blend Organic Ceylon Cinnamon Powder 2oz" class="product-img active no-zoom">
+                            <img src="02-nutrition.JPG" alt="Nutrition Facts" class="product-img no-zoom">
+                            <img src="03-ingredients.jpg" alt="Ingredients" class="product-img no-zoom">
+                            <img src="04-barcode.jpg" alt="Product barcode" class="product-img no-zoom">
                         </div>
                         <div class="image-dots">
                             <span class="dot active" onclick="showImage(this, 0)"></span>
@@ -99,76 +162,171 @@
                             <span class="dot" onclick="showImage(this, 2)"></span>
                             <span class="dot" onclick="showImage(this, 3)"></span>
                         </div>
-                        <h3>Organic Ceylon Cinnamon Powder</h3>
-                        <p>Premium quality finely ground cinnamon - Net Wt. 59g | 2 oz</p>
-                        <div class="price">
-                            <a href="https://www.amazon.com/dp/B0HF41K24X" target="_blank" rel="noopener noreferrer">Available on Amazon</a>
+                        <div class="product-info">
+                            <span class="product-category">Cinnamon Powder</span>
+                            <h3>Organic Ceylon Cinnamon Powder</h3>
+                            <p class="product-weight">Net Wt. 59g &nbsp;|&nbsp; 2 oz</p>
+                            <div class="product-stars">★★★★★ <span>5.0</span></div>
+                            <a class="btn-buy" href="https://www.amazon.com/dp/B0HF41K24X" target="_blank" rel="noopener noreferrer">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                                Buy on Amazon
+                            </a>
                         </div>
-                        <a class="buy-button" href="https://www.amazon.com/dp/B0HF41K24X" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
                     </div>
+
                 </div>
             </div>
         </section>
 
-        <section id="about" class="about">
+        <!-- WHY OG BLEND -->
+        <section class="why-section">
             <div class="container">
-                <h2>About Ceylon Cinnamon</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <h3>The True Cinnamon</h3>
-                        <p>Ceylon cinnamon, also known as "true cinnamon," is native to Sri Lanka and is considered the finest cinnamon in the world. Unlike common cassia cinnamon, Ceylon cinnamon has a delicate, sweet flavor and contains significantly lower levels of coumarin.</p>
-                        <div class="certifications">
-                            <div class="cert-badge">USDA Organic</div>
-                            <div class="cert-badge">Kosher</div>
-                            <div class="cert-badge">GMO Free</div>
-                            <div class="cert-badge">Vegan Friendly</div>
-                            <div class="cert-badge">Filler Free</div>
-                        </div>
-                        <ul>
-                            <li>✓ 100% Organic & Natural</li>
-                            <li>✓ Directly sourced from Sri Lankan farms</li>
-                            <li>✓ Low coumarin content</li>
-                            <li>✓ Premium quality guaranteed</li>
+                <div class="why-grid">
+                    <div class="why-text">
+                        <span class="section-eyebrow">Why OG Blend</span>
+                        <h2>The Standard for True Cinnamon</h2>
+                        <p>Ceylon cinnamon — Cinnamomum verum — is native to Sri Lanka and is botanically distinct from the cassia sold in most grocery stores. It has a lighter, sweeter flavor and far lower coumarin levels, making it the cinnamon of choice for health-conscious consumers worldwide.</p>
+                        <ul class="why-list">
+                            <li>
+                                <div class="why-icon">🌿</div>
+                                <div>
+                                    <strong>Farm to shelf transparency</strong>
+                                    <span>We work directly with certified organic farms in Sri Lanka's cinnamon-growing heartland.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="why-icon">🔬</div>
+                                <div>
+                                    <strong>Third-party lab tested</strong>
+                                    <span>Every batch is tested for purity, potency, and the absence of heavy metals or contaminants.</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="why-icon">📦</div>
+                                <div>
+                                    <strong>Sealed for freshness</strong>
+                                    <span>Packed in resealable, airtight packaging to preserve aroma and potency from the moment of harvest.</span>
+                                </div>
+                            </li>
                         </ul>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2>Contact Us</h2>
-                <p class="contact-subtitle">Drop us a line!</p>
-                <div class="contact-content">
-                    <form class="contact-form" onsubmit="submitForm(event)">
-                        <input type="text" name="name" placeholder="Name" required>
-                        <input type="email" name="email" placeholder="Email*" required>
-                        <textarea name="message" placeholder="Message" rows="5" required></textarea>
-                        <p class="signup-text">Sign up for our email list for updates, promotions, and more.</p>
-                        <button type="submit" class="send-button">Send</button>
-                    </form>
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <strong>Email:</strong> info@ogblend.store
-                        </div>
-                        <div class="contact-item">
-                            <strong>Phone:</strong> +1 (833) OG-BLEND (64-25363)
-                        </div>
-                        <div class="contact-item">
-                            <strong>Imported and Distributed by:</strong><br>
-                            YSM Trading Corp<br>
-                            244 Madison Ave, #1156<br>
-                            New York, NY 10016, USA
+                    <div class="why-certs">
+                        <div class="cert-grid">
+                            <div class="cert-card">
+                                <div class="cert-icon">🌾</div>
+                                <span>USDA Organic</span>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-icon">✡️</div>
+                                <span>Kosher</span>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-icon">🚫</div>
+                                <span>GMO Free</span>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-icon">🌱</div>
+                                <span>Vegan</span>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-icon">💯</div>
+                                <span>Filler Free</span>
+                            </div>
+                            <div class="cert-card">
+                                <div class="cert-icon">🇱🇰</div>
+                                <span>Sri Lankan Origin</span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Get in Touch</span>
+                    <h2>Contact Us</h2>
+                    <p>Questions, wholesale inquiries, or just want to say hello — we'd love to hear from you.</p>
+                </div>
+                <div class="contact-grid">
+                    <form class="contact-form" onsubmit="submitForm(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Name</label>
+                                <input type="text" name="name" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea name="message" placeholder="How can we help?" rows="5" required></textarea>
+                        </div>
+                        <p class="signup-text">✓ Sign up for exclusive offers and updates</p>
+                        <button type="submit" class="btn-primary btn-full">Send Message</button>
+                    </form>
+                    <div class="contact-details">
+                        <div class="contact-card">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:info@ogblend.store">info@ogblend.store</a>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <strong>Phone</strong>
+                                <span>+1 (833) OG-BLEND</span>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <strong>Imported &amp; Distributed by</strong>
+                                <span>YSM Trading Corp<br>244 Madison Ave, #1156<br>New York, NY 10016, USA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2024 OG Blend. All rights reserved.</p>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="IMG_6486.JPG" alt="OG Blend Logo" class="footer-logo">
+                <p>Bringing the world's finest Ceylon cinnamon from Sri Lankan organic farms to your kitchen.</p>
+            </div>
+            <div class="footer-links">
+                <strong>Quick Links</strong>
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-links">
+                <strong>Products</strong>
+                <a href="https://www.amazon.com/dp/B0FWMWVMGT" target="_blank" rel="noopener noreferrer">Cinnamon Powder 1 lb</a>
+                <a href="https://www.amazon.com/dp/B0FWNHMYPP" target="_blank" rel="noopener noreferrer">Cinnamon Sticks 1 oz</a>
+                <a href="https://www.amazon.com/dp/B0HF41K24X" target="_blank" rel="noopener noreferrer">Cinnamon Powder 2 oz</a>
+            </div>
+            <div class="footer-links">
+                <strong>Contact</strong>
+                <a href="mailto:info@ogblend.store">info@ogblend.store</a>
+                <span>+1 (833) OG-BLEND</span>
+                <span>New York, NY</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 OG Blend / YSM Trading Corp. All rights reserved.</p>
         </div>
     </footer>
 
